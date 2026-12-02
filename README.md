@@ -103,8 +103,8 @@ summary(model, input_size=(1, 28, 28))
 # Train the autoencoder
 def train(model, loader, criterion, optimizer, epochs=5):
     model.train()
-    print("Name: RESHMA R")
-    print("Register Number: 212224040274")
+    print("Name: SANJAYKUMAR B")
+    print("Register Number: 212224230242")
     for epoch in range(epochs):
         running_loss = 0.0
         for images_, _ in loader:
@@ -133,8 +133,8 @@ def visualize_denoising(model, loader, num_images=10):
     noisy_images = noisy_images.cpu().numpy()
     outputs = outputs.cpu().numpy()
 
-    print("Name: RESHMA R")
-    print("Register Number: 212224040274")
+    print("Name: SANJAYKUMAR B")
+    print("Register Number: 212224230242")
     plt.figure(figsize=(18, 6))
     for i in range(num_images):
         # Original
@@ -166,17 +166,20 @@ visualize_denoising(model, test_loader)
 ### OUTPUT:
 ### Model Summary
 
-<img width="802" height="531" alt="Screenshot 2026-03-19 122101" src="https://github.com/user-attachments/assets/01ae497d-455f-4cfe-9134-07a0f71cab6d" />
+<img width="733" height="407" alt="image" src="https://github.com/user-attachments/assets/74f7fd7f-980f-40a3-ba89-520f2bd7c801" />
+
 
 
 ### Training loss
 
-<img width="504" height="164" alt="Screenshot 2026-03-19 122151" src="https://github.com/user-attachments/assets/6f7e4aa3-719d-4c78-b4c7-5382e18476b6" />
+<img width="450" height="121" alt="image" src="https://github.com/user-attachments/assets/35d4a864-d33c-4308-89bd-3ef7db260d20" />
+
 
 
 ## Original vs Noisy Vs Reconstructed Image
 
-<img width="1729" height="601" alt="Screenshot 2026-03-19 122209" src="https://github.com/user-attachments/assets/4b776c0f-89ed-4076-84d6-4db8327c38a5" />
+<img width="896" height="330" alt="image" src="https://github.com/user-attachments/assets/0eb108bc-bf76-4093-9797-fc12201de609" />
+
 
 
 ## RESULT:
